@@ -1,0 +1,22 @@
+{
+  "rpcUrl": "http://127.0.0.1:8899",
+  "programId": "ABatkoJpEYR3sGBKeLf7aYZaKgBTtgvonxJNEM5MSm5q",
+  "ammProgramId": "CP2fNTqk9F3D6jGrfuue67Rxf4zHGeJtxsHABnTgLBmk",
+  "mintA": "3f49opzJvnAaUTFxM91cF7g5YZNz9KCV6XZVJzFbMgvb",
+  "mintB": "13EMN4XA9oYehutpCV4bRyYMdETaoBzHT5ii7iBiPG6G",
+  "shareMint": "CY5GPBYaf69eHA21jH1hgMrpQnRaqdp5mCjksiZCbQYG",
+  "vaultStatePda": "bFG8aYCz81s2osjR56spRHvNCzbYdusE5UjKTgm8dPP",
+  "vaultTokenA": "57kNf2hTA61wo7dVrExr8xM9PPoqoiCmUM3zoNdUcoBk",
+  "vaultTokenB": "GtVBGP5Cm7QZjxtx4Twe6VxHw2QN9e4pe1GXCV5mGTB8",
+  "vaultLpAccount": "HPjeauwB1QP6vvHrYHdie1qUuVu7QZUkChAYoosFBNwm",
+  "ammPoolPda": "64oRX6uCvhXRwywdKAC8jvPP6M9jY5aRaFJtwn8jKWrZ",
+  "ammLpMintPda": "51jMpAF1aAd8t87r4xYT4AMbDmoTh3ecty8vTT799NP5",
+  "ammVaultA": "BmGbWwojU8vr9tUhk8AXdPCRnavNCxVpwTGBWURTFhVQ",
+  "ammVaultB": "AA743jG5nCc1WHgiYHh4NT38ufGpGpUrthGrCkJfT2oF",
+  "adminPk": "EQQJfUiEwcxn8ThJf7Jvo8dPGXQ3ghQK5UzhJ2xcmGdh",
+  "adminA": "22CxjV7HAh45AMFs169yJwQoMr6H1nqrmmtGK6jMdria",
+  "adminB": "5PsYZs38JLAEmZrmsWTYK7x5HZcsaL9F6xPjC84g9gjr",
+  "adminLp": "4fasyMaTf2cxhezQAtKFu4kyDZZZ1mLdyM7ywkK3y6bn",
+  "adminShare": "9jCMPgnNhXdEkB5ZpCe4mY8x1qXw5AsFU8e7kTu7XANA",
+  "userPosPda": "9Ps1zvhMAUzVvoxRfTG4NKs6cpC2cuZfCjGYUnENcTKk"
+}
